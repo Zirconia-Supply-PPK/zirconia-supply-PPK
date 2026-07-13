@@ -7,7 +7,7 @@
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>FAQ & Product Guide — Zirconia Supply PPK</title>
-  <meta name="description" content="Frequently asked questions about ordering Yucera zirconia discs. Delivery, minimum order, shades, product selection guide."/>
+  <meta name="description" content="Frequently asked questions about ordering Yucera and Aidite zirconia discs. Delivery, minimum order, shades, product selection guide."/>
   <meta name="google-site-verification" content="-d7JUG5Y8nZT4lHd_PQIs2jnSjKTvfIoTDM-q8-z7tU"/>
   <link rel="icon" type="image/x-icon" href="favicon.ico"/>
   <link rel="apple-touch-icon" href="apple-touch-icon.png"/>
@@ -159,7 +159,7 @@
   <div class="quiz">
     <!-- Step 1 -->
     <div class="quiz-step active" id="step1">
-      <div class="quiz-progress">Step 1 of 3</div>
+      <div class="quiz-progress">Step 1 of 4</div>
       <div class="quiz-q">Where is the restoration?</div>
       <div class="quiz-options">
         <button class="quiz-btn" onclick="pick('location','anterior',this)">🦷 Anterior (front teeth)</button>
@@ -169,7 +169,7 @@
     </div>
     <!-- Step 2 -->
     <div class="quiz-step" id="step2">
-      <div class="quiz-progress">Step 2 of 3</div>
+      <div class="quiz-progress">Step 2 of 4</div>
       <div class="quiz-q">What is the restoration type?</div>
       <div class="quiz-options">
         <button class="quiz-btn" onclick="pick('type','crown',this)">👑 Crown / Onlay / Inlay</button>
@@ -180,13 +180,23 @@
     </div>
     <!-- Step 3 -->
     <div class="quiz-step" id="step3">
-      <div class="quiz-progress">Step 3 of 3</div>
+      <div class="quiz-progress">Step 3 of 4</div>
       <div class="quiz-q">What matters most?</div>
       <div class="quiz-options">
         <button class="quiz-btn" onclick="pick('priority','aesthetics',this)">💎 Maximum aesthetics & translucency</button>
         <button class="quiz-btn" onclick="pick('priority','strength',this)">💪 Maximum strength & durability</button>
         <button class="quiz-btn" onclick="pick('priority','balance',this)">⚖️ Balance of both</button>
         <button class="quiz-btn" onclick="pick('priority','value',this)">💰 Best value</button>
+      </div>
+    </div>
+    <!-- Step 4 -->
+    <div class="quiz-step" id="step4">
+      <div class="quiz-progress">Step 4 of 4</div>
+      <div class="quiz-q">Do you have a brand preference?</div>
+      <div class="quiz-options">
+        <button class="quiz-btn" onclick="pick('brand','yucera',this)">🟡 Yucera</button>
+        <button class="quiz-btn" onclick="pick('brand','aidite',this)">🔵 Aidite</button>
+        <button class="quiz-btn" onclick="pick('brand','none',this)">🤝 No preference — recommend either</button>
       </div>
     </div>
 
@@ -266,7 +276,14 @@
     <button class="faq-q" onclick="toggleFaq(this)">
       What is the minimum order? <span class="faq-icon">+</span>
     </button>
-    <div class="faq-a">The minimum order is <strong>5 discs</strong>. You can mix products and sizes freely — for example, 3× ST Multilayer 98×14 and 2× 4D PRO 98×16 counts as 5 discs.</div>
+    <div class="faq-a">The minimum order is <strong>5 discs</strong>. You can mix products and sizes freely — for example, 3× ST Multilayer 98×14 and 2× 4D PRO 98×16 counts as 5 discs. You can also mix Yucera and Aidite products in the same order.</div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-q" onclick="toggleFaq(this)">
+      Which brands do you supply — Yucera and Aidite, what's the difference? <span class="faq-icon">+</span>
+    </button>
+    <div class="faq-a">We supply two zirconia brands: <strong>Yucera</strong> (ST Multilayer, SHT Multilayer, 4D PRO, 3D Plus Multilayer, 3D Nature, Pro Master, ST/HT White) and <strong>Aidite</strong> (Aizir, 3D Pro Zir Ultra, 3D Pro Zir MAX, AiZir Flash SHT-FPM, AiZir Flash Long Span Bridge). Both are ISO 13485 and CE certified. Choosing between them usually comes down to your lab's preferred workflow, price point, and the specific case — feel free to ask us and we'll recommend the best option, or try the <a href="#quiz" style="color:var(--gold);">Smart Selection Quiz</a> above.</div>
   </div>
 
   <div class="faq-item">
@@ -306,9 +323,9 @@
 
   <div class="faq-item">
     <button class="faq-q" onclick="toggleFaq(this)">
-      What sintering temperature do Yucera discs require? <span class="faq-icon">+</span>
+      What sintering temperature do the discs require? <span class="faq-icon">+</span>
     </button>
-    <div class="faq-a">Most Yucera discs sinter at <strong>1530°C</strong> (ST Multilayer, SHT Multilayer, 3D Plus, ST/HT White). The 4D PRO, 3D Nature, and Pro Master sinter at <strong>1500°C</strong>. Always check the product spec before sintering.</div>
+    <div class="faq-a">Most Yucera discs sinter at <strong>1530°C</strong> (ST Multilayer, SHT Multilayer, 3D Plus, ST/HT White). The 4D PRO, 3D Nature, and Pro Master sinter at <strong>1500°C</strong>. For Aidite discs (Aizir, 3D Pro Zir Ultra, 3D Pro Zir MAX, AiZir Flash SHT-FPM, AiZir Flash Long Span Bridge), please follow the sintering parameters on the Aidite technical datasheet supplied with your order — the "Flash" line is designed for speed sintering.</div>
   </div>
 
   <div class="faq-item">
@@ -348,9 +365,9 @@
     btn.closest('.quiz-options').querySelectorAll('.quiz-btn').forEach(b=>b.classList.remove('selected'));
     btn.classList.add('selected');
 
-    const steps = ['location','type','priority'];
+    const steps = ['location','type','priority','brand'];
     const idx = steps.indexOf(key);
-    if (idx < 2) {
+    if (idx < 3) {
       setTimeout(() => {
         document.getElementById('step'+(idx+1)).classList.remove('active');
         document.getElementById('step'+(idx+2)).classList.add('active');
@@ -361,35 +378,46 @@
   }
 
   function showResult() {
-    const {location, type, priority} = answers;
-    let name, why;
+    const {location, type, priority, brand} = answers;
+    let yucera = {}, aidite = {};
 
     if (type === 'veneer' || (location === 'anterior' && priority === 'aesthetics')) {
-      name = '3D Nature';
-      why = 'With transmittance up to 57%, the 3D Nature delivers the most lifelike optical properties in the range — perfect for veneers and high-aesthetic anterior cases.';
+      yucera = { name: '3D Nature', why: 'With transmittance up to 57%, the 3D Nature delivers the most lifelike optical properties in the Yucera range — perfect for veneers and high-aesthetic anterior cases.' };
+      aidite = { name: '3D Pro Zir Ultra', why: 'Aidite\'s high-performance disc, positioned for labs seeking a step up in strength and aesthetics for veneers and anterior cases.' };
     } else if (type === 'implant' || location === 'both') {
       if (priority === 'strength') {
-        name = '3D Plus Multilayer';
-        why = 'Maximum 1200 MPa bending strength makes the 3D Plus ideal for high-stress implant crowns and full-arch cases where durability is non-negotiable.';
+        yucera = { name: '3D Plus Multilayer', why: 'Maximum 1200 MPa bending strength makes the 3D Plus ideal for high-stress implant crowns and full-arch cases where durability is non-negotiable.' };
       } else {
-        name = '4D PRO';
-        why = 'The 4D PRO\'s four-dimensional gradient (700–1200 MPa, 43–57% translucency) is engineered specifically for implant and full-arch cases — combining strength at the cervical with aesthetics at the incisal.';
+        yucera = { name: '4D PRO', why: 'The 4D PRO\'s four-dimensional gradient (700–1200 MPa, 43–57% translucency) is engineered specifically for implant and full-arch cases — combining strength at the cervical with aesthetics at the incisal.' };
       }
+      aidite = { name: '3D Pro Zir MAX', why: 'Aidite\'s flagship disc, available in extra-thick 98×28 and 98×30 sizes — built for large full-arch and multi-unit implant cases.' };
     } else if (priority === 'value') {
-      name = 'ST / HT White';
-      why = 'The most economical option in the range at €64 from 98×12mm. 1200 MPa strength and reliable sintering — the workhorse for high-volume labs.';
+      yucera = { name: 'ST / HT White', why: 'The most economical option in the Yucera range at €41 from 98×12mm. 1200 MPa strength and reliable sintering — the workhorse for high-volume labs.' };
+      aidite = { name: 'Aizir', why: 'Aidite\'s reliable, everyday zirconia from €100 (98×12mm) — a dependable, well-balanced choice for standard crown and bridge work.' };
     } else if (priority === 'strength' && type === 'bridge') {
-      name = 'ST Multilayer';
-      why = 'At 1100 MPa with a smooth gradient, the ST Multilayer is the reliable choice for multi-unit bridges where structural integrity comes first.';
+      yucera = { name: 'ST Multilayer', why: 'At 1100 MPa with a smooth gradient, the ST Multilayer is the reliable choice for multi-unit bridges where structural integrity comes first.' };
+      aidite = { name: '3D Pro Zir Ultra', why: 'Aidite\'s high-performance disc, built for labs that need extra strength and durability in multi-unit bridge work.' };
     } else if (priority === 'aesthetics' && location === 'anterior') {
-      name = 'SHT Multilayer';
-      why = '46% transmittance with a smooth gradient makes the SHT the go-to for anterior crowns and bridges where natural aesthetics are essential.';
+      yucera = { name: 'SHT Multilayer', why: '46% transmittance with a smooth gradient makes the SHT the go-to for anterior crowns and bridges where natural aesthetics are essential.' };
+      aidite = { name: '3D Pro Zir Ultra', why: 'Aidite\'s high-performance disc, a strong choice for anterior crowns and bridges where aesthetics matter.' };
     } else if (priority === 'balance') {
-      name = 'Pro Master';
-      why = 'Made from 100% TOSOH zirconia, the Pro Master covers the full range — 800–1200 MPa strength and 43–57% translucency — making it suitable for virtually any indication.';
+      yucera = { name: 'Pro Master', why: 'Made from 100% TOSOH zirconia, the Pro Master covers the full range — 800–1200 MPa strength and 43–57% translucency — making it suitable for virtually any indication.' };
+      aidite = { name: '3D Pro Zir Ultra', why: 'Aidite\'s high-performance disc, offering a solid balance of strength and aesthetics for most restorations.' };
     } else {
-      name = '3D Plus Multilayer';
-      why = 'With 1200 MPa strength and a natural 3D gradient, the 3D Plus Multilayer is a versatile all-rounder for crowns, implants, and anterior cases.';
+      yucera = { name: '3D Plus Multilayer', why: 'With 1200 MPa strength and a natural 3D gradient, the 3D Plus Multilayer is a versatile all-rounder for crowns, implants, and anterior cases.' };
+      aidite = { name: 'Aizir', why: 'Aidite\'s reliable everyday zirconia — a versatile, well-balanced choice for crowns and bridges.' };
+    }
+
+    let name, why;
+    if (brand === 'aidite') {
+      name = aidite.name + ' (Aidite)';
+      why = aidite.why;
+    } else if (brand === 'yucera') {
+      name = yucera.name + ' (Yucera)';
+      why = yucera.why;
+    } else {
+      name = yucera.name + ' (Yucera) or ' + aidite.name + ' (Aidite)';
+      why = yucera.why + ' Alternatively, from our Aidite line: ' + aidite.why;
     }
 
     document.getElementById('result-name').textContent = 'Our recommendation: ' + name;
