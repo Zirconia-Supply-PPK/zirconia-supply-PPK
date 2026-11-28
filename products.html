@@ -7,7 +7,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Products — Zirconia Supply PPK</title>
-  <meta name="description" content="Full Yucera and Aidite zirconia disc product range with pricing. ST Multilayer, SHT, 4D PRO, 3D Plus, 3D Nature, Pro Master, ST/HT White, Aizir, 3D Pro Zir Ultra, 3D Pro Zir MAX, AiZir Flash SHT-FPM, AiZir Flash Long Span Bridge." />
+  <meta name="description" content="Yucera zirconia discs and additional CAD/CAM dental materials for laboratories across Europe." />
   <meta name="google-site-verification" content="-d7JUG5Y8nZT4lHd_PQIs2jnSjKTvfIoTDM-q8-z7tU" />
   <link rel="icon" type="image/x-icon" href="favicon.ico" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -145,25 +145,6 @@
     .indications { display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:2rem; }
     .ind-tag { font-size:0.75rem; padding:0.3rem 0.8rem; background:var(--cream); color:var(--mid); border:1px solid rgba(184,154,94,0.2); }
 
-    /* PRICE TABLE */
-    .price-table { width:100%; border-collapse:collapse; }
-    .price-table caption {
-      text-align:left; font-size:0.75rem; letter-spacing:0.15em;
-      text-transform:uppercase; color:var(--mid); padding-bottom:0.8rem;
-    }
-    .price-table th {
-      text-align:left; font-size:0.75rem; letter-spacing:0.1em;
-      text-transform:uppercase; color:var(--mid);
-      padding:0.7rem 1rem; background:var(--cream);
-      border-bottom:1px solid rgba(184,154,94,0.2);
-    }
-    .price-table td {
-      padding:0.75rem 1rem; font-size:0.9rem;
-      border-bottom:1px solid rgba(184,154,94,0.1);
-    }
-    .price-table tr:last-child td { border-bottom:none; }
-    .price-table tr:hover td { background:rgba(184,154,94,0.04); }
-    .price-col { font-family:'Cormorant Garamond',serif; font-size:1.1rem; color:var(--gold); font-weight:600; }
     .cta-row { padding-top:1.5rem; display:flex; gap:1rem; align-items:center; flex-wrap:wrap; }
     .btn-quote {
       background:var(--dark); color:white;
@@ -183,8 +164,26 @@
     .comp-table td { padding:0.8rem 1rem; font-size:0.85rem; border-bottom:1px solid rgba(184,154,94,0.1); white-space:nowrap; }
     .comp-table tr:hover td { background:rgba(184,154,94,0.04); }
     .comp-table .product-col { font-weight:500; color:var(--dark); }
-    .comp-table .price-start { color:var(--gold); font-family:'Cormorant Garamond',serif; font-size:1rem; font-weight:600; }
     .badge-best { background:var(--gold); color:white; font-size:0.65rem; padding:0.15rem 0.5rem; letter-spacing:0.08em; text-transform:uppercase; margin-left:0.5rem; }
+
+    /* ADDITIONAL YUCERA MATERIALS */
+    .additional-materials { padding:5rem 4rem; background:var(--cream); border-top:1px solid rgba(184,154,94,0.15); scroll-margin-top:140px; }
+    .additional-materials-inner { max-width:1200px; margin:0 auto; }
+    .additional-materials h2 { font-family:'Cormorant Garamond',serif; font-size:2.4rem; font-weight:300; color:var(--dark); margin-bottom:0.7rem; }
+    .materials-intro { color:var(--mid); font-size:0.95rem; line-height:1.7; max-width:720px; margin-bottom:2rem; }
+    .materials-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1rem; }
+    .material-card { min-height:230px; padding:1.4rem; background:white; border:1px solid rgba(184,154,94,0.18); display:flex; flex-direction:column; }
+    .material-card .material-type { color:var(--gold); font-size:0.68rem; letter-spacing:0.14em; text-transform:uppercase; margin-bottom:0.8rem; }
+    .material-card h3 { color:var(--dark); font-family:'Cormorant Garamond',serif; font-size:1.45rem; font-weight:600; line-height:1.2; margin-bottom:0.7rem; }
+    .material-card p { color:var(--mid); font-size:0.84rem; line-height:1.65; }
+    .materials-contact { margin-top:2rem; display:flex; align-items:center; gap:1rem; flex-wrap:wrap; }
+    .materials-contact p { color:var(--mid); font-size:0.86rem; }
+    @media(max-width:1000px) { .materials-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+    @media(max-width:600px) {
+      .additional-materials { padding:3.5rem 1.25rem; }
+      .materials-grid { grid-template-columns:1fr; }
+      .material-card { min-height:0; }
+    }
 
     @media(max-width:900px) {
       .product-layout { grid-template-columns:1fr; }
@@ -220,7 +219,7 @@
     <div class="nav-logo">Zirconia <span>Supply</span> PPK</div>
   </div>
 </nav>
-<a href="https://wa.me/77773562239" target="_blank" title="Chat on WhatsApp" style="position:fixed;bottom:2rem;right:2rem;z-index:999;width:58px;height:58px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,0.4);transition:transform 0.3s;text-decoration:none;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'"><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+<a href="https://wa.me/33752952860" target="_blank" title="Chat on WhatsApp" style="position:fixed;bottom:2rem;right:2rem;z-index:999;width:58px;height:58px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,0.4);transition:transform 0.3s;text-decoration:none;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'"><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
 
 <div class="page-header">
   <div class="page-header-bg">
@@ -232,9 +231,9 @@
       <polygon points="300,100 325,115 325,145 300,160 275,145 275,115" fill="none" stroke="rgba(74,127,165,0.12)" stroke-width="1"/>
     </svg>
   </div>
-  <span>Yucera &amp; Aidite Zirconia · ISO 13485 · CE 1639 · FDA</span>
-  <h1>Product Range &amp;<br/>Pricing</h1>
-  <p>All discs are 98mm diameter. Prices in EUR per disc. Minimum order: 5 discs. Delivery across Europe.</p>
+  <span>Yucera Zirconia · ISO 13485 · CE 1639 · FDA</span>
+  <h1>Product Range</h1>
+  <p>Explore Yucera zirconia discs and additional CAD/CAM materials for dental laboratories.</p>
 </div>
 
 <!-- B2B GUARANTEES BANNER -->
@@ -251,15 +250,6 @@
         <div style="font-size:0.85rem;color:white;font-weight:500;margin-bottom:0.3rem;">🇪🇺 Full MDR & CE Compliance</div>
         <div style="font-size:0.78rem;color:rgba(255,255,255,0.55);line-height:1.5;">100% certified fresh factory batches. Completely safe and legal for EU patients.</div>
       </div>
-      <div style="flex:1;min-width:200px;">
-        <div style="font-size:0.85rem;color:white;font-weight:500;margin-bottom:0.3rem;">🤝 B2B Loyalty Programme</div>
-        <div style="font-size:0.78rem;color:rgba(255,255,255,0.55);line-height:1.5;">1st order: 10% welcome discount. 2nd order: standard price. 3rd order: 3% off, 4th order: 6% off. From your 5th order: permanent VIP status with 12% off everything.</div>
-      </div>
-      <div style="flex:1;min-width:200px;background:rgba(184,154,94,0.12);border:1px solid rgba(184,154,94,0.3);padding:0.8rem 1rem;">
-        <div style="font-size:0.85rem;color:#d4b87a;font-weight:600;margin-bottom:0.3rem;">🔥 Welcome to the Future of Milling</div>
-        <div style="font-size:0.78rem;color:rgba(255,255,255,0.75);line-height:1.5;">Get <strong style="color:#d4b87a;">10% OFF</strong> your first order with code: <strong style="color:#d4b87a;">WELCOME10</strong></div>
-        <a href="#" onclick="openOrder();return false;" style="display:inline-block;margin-top:0.6rem;background:#b89a5e;color:white;padding:0.4rem 1rem;font-size:0.72rem;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;">Use Code WELCOME10 →</a>
-      </div>
     </div>
   </div>
 </div>
@@ -271,7 +261,7 @@
   <button class="filter-btn" onclick="filterTag(this,'anterior')">Anterior</button>
   <button class="filter-btn" onclick="filterTag(this,'white')">Monolithic White</button>
   <button class="filter-btn" onclick="filterTag(this,'premium')">Premium</button>
-  <button class="filter-btn" onclick="filterTag(this,'aidit')">Aidit Brand</button>
+  <a class="filter-btn" href="#additional-materials" style="display:inline-flex;align-items:center;text-decoration:none;">Additional Materials</a>
 </div>
 
 <section class="products-section">
@@ -296,19 +286,7 @@
         <div class="indications">
           <span class="ind-tag">Crown</span><span class="ind-tag">Onlay</span><span class="ind-tag">Inlay</span><span class="ind-tag">2–5 Unit Bridge</span><span class="ind-tag">Anterior</span>
         </div>
-        <table class="price-table">
-          <caption>Pricing by Size (98mm diameter)</caption>
-          <thead><tr><th>Size (mm)</th><th>Thickness</th><th>Price (€)</th></tr></thead>
-          <tbody>
-            <tr><td>98×12</td><td>12 mm</td><td class="price-col">€64.00</td></tr>
-            <tr><td>98×14</td><td>14 mm</td><td class="price-col">€68.00</td></tr>
-            <tr><td>98×16</td><td>16 mm</td><td class="price-col">€72.00</td></tr>
-            <tr><td>98×18</td><td>18 mm</td><td class="price-col">€76.00</td></tr>
-            <tr><td>98×20</td><td>20 mm</td><td class="price-col">€80.00</td></tr>
-            <tr><td>98×22</td><td>22 mm</td><td class="price-col">€84.00</td></tr>
-            <tr><td>98×25</td><td>25 mm</td><td class="price-col">€92.50</td></tr>
-          </tbody>
-        </table>
+
         <div class="cta-row">
           <a href="contact.html" class="btn-quote">Order Now</a>
           <span class="min-note">Min. 5 discs · EU delivery · Payment on request</span>
@@ -337,19 +315,7 @@
         <div class="indications">
           <span class="ind-tag">Crown</span><span class="ind-tag">Inlay</span><span class="ind-tag">Onlay</span><span class="ind-tag">2–5 Unit Bridge</span><span class="ind-tag">Anterior</span>
         </div>
-        <table class="price-table">
-          <caption>Pricing by Size (98mm diameter)</caption>
-          <thead><tr><th>Size (mm)</th><th>Thickness</th><th>Price (€)</th></tr></thead>
-          <tbody>
-            <tr><td>98×12</td><td>12 mm</td><td class="price-col">€79.00</td></tr>
-            <tr><td>98×14</td><td>14 mm</td><td class="price-col">€85.50</td></tr>
-            <tr><td>98×16</td><td>16 mm</td><td class="price-col">€92.50</td></tr>
-            <tr><td>98×18</td><td>18 mm</td><td class="price-col">€99.00</td></tr>
-            <tr><td>98×20</td><td>20 mm</td><td class="price-col">€105.50</td></tr>
-            <tr><td>98×22</td><td>22 mm</td><td class="price-col">€112.50</td></tr>
-            <tr><td>98×25</td><td>25 mm</td><td class="price-col">€119.00</td></tr>
-          </tbody>
-        </table>
+
         <div class="cta-row">
           <a href="contact.html" class="btn-quote">Order Now</a>
           <span class="min-note">Min. 5 discs · EU delivery · Payment on request</span>
@@ -378,19 +344,7 @@
         <div class="indications">
           <span class="ind-tag">Crown</span><span class="ind-tag">Implant</span><span class="ind-tag">14-Unit Bridge</span><span class="ind-tag">Anterior</span><span class="ind-tag">Posterior</span>
         </div>
-        <table class="price-table">
-          <caption>Pricing by Size (98mm diameter)</caption>
-          <thead><tr><th>Size (mm)</th><th>Thickness</th><th>Price (€)</th></tr></thead>
-          <tbody>
-            <tr><td>98×12</td><td>12 mm</td><td class="price-col">€101.00</td></tr>
-            <tr><td>98×14</td><td>14 mm</td><td class="price-col">€111.00</td></tr>
-            <tr><td>98×16</td><td>16 mm</td><td class="price-col">€121.00</td></tr>
-            <tr><td>98×18</td><td>18 mm</td><td class="price-col">€131.00</td></tr>
-            <tr><td>98×20</td><td>20 mm</td><td class="price-col">€141.00</td></tr>
-            <tr><td>98×22</td><td>22 mm</td><td class="price-col">€151.00</td></tr>
-            <tr><td>98×25</td><td>25 mm</td><td class="price-col">€160.00</td></tr>
-          </tbody>
-        </table>
+
         <div class="cta-row">
           <a href="contact.html" class="btn-quote">Order Now</a>
           <span class="min-note">Min. 5 discs · EU delivery · Payment on request</span>
@@ -419,19 +373,7 @@
         <div class="indications">
           <span class="ind-tag">Crown</span><span class="ind-tag">Onlay</span><span class="ind-tag">Inlay</span><span class="ind-tag">Implant</span><span class="ind-tag">Anterior</span>
         </div>
-        <table class="price-table">
-          <caption>Pricing by Size (98mm diameter)</caption>
-          <thead><tr><th>Size (mm)</th><th>Thickness</th><th>Price (€)</th></tr></thead>
-          <tbody>
-            <tr><td>98×12</td><td>12 mm</td><td class="price-col">€85.50</td></tr>
-            <tr><td>98×14</td><td>14 mm</td><td class="price-col">€92.50</td></tr>
-            <tr><td>98×16</td><td>16 mm</td><td class="price-col">€100.00</td></tr>
-            <tr><td>98×18</td><td>18 mm</td><td class="price-col">€106.00</td></tr>
-            <tr><td>98×20</td><td>20 mm</td><td class="price-col">€112.50</td></tr>
-            <tr><td>98×22</td><td>22 mm</td><td class="price-col">€118.50</td></tr>
-            <tr><td>98×25</td><td>25 mm</td><td class="price-col">€125.00</td></tr>
-          </tbody>
-        </table>
+
         <div class="cta-row">
           <a href="contact.html" class="btn-quote">Order Now</a>
           <span class="min-note">Min. 5 discs · EU delivery · Payment on request</span>
@@ -460,19 +402,7 @@
         <div class="indications">
           <span class="ind-tag">Veneer</span><span class="ind-tag">Anterior</span><span class="ind-tag">Posterior</span><span class="ind-tag">Inlay</span><span class="ind-tag">Multi-unit Bridge</span>
         </div>
-        <table class="price-table">
-          <caption>Pricing by Size (98mm diameter)</caption>
-          <thead><tr><th>Size (mm)</th><th>Thickness</th><th>Price (€)</th></tr></thead>
-          <tbody>
-            <tr><td>98×12</td><td>12 mm</td><td class="price-col">€85.00</td></tr>
-            <tr><td>98×14</td><td>14 mm</td><td class="price-col">€92.00</td></tr>
-            <tr><td>98×16</td><td>16 mm</td><td class="price-col">€100.00</td></tr>
-            <tr><td>98×18</td><td>18 mm</td><td class="price-col">€107.00</td></tr>
-            <tr><td>98×20</td><td>20 mm</td><td class="price-col">€114.50</td></tr>
-            <tr><td>98×22</td><td>22 mm</td><td class="price-col">€121.50</td></tr>
-            <tr><td>98×25</td><td>25 mm</td><td class="price-col">€128.00</td></tr>
-          </tbody>
-        </table>
+
         <div class="cta-row">
           <a href="contact.html" class="btn-quote">Order Now</a>
           <span class="min-note">Min. 5 discs · EU delivery · Payment on request</span>
@@ -501,19 +431,7 @@
         <div class="indications">
           <span class="ind-tag">Crown</span><span class="ind-tag">Anterior</span><span class="ind-tag">14-Unit Bridge</span><span class="ind-tag">Posterior</span><span class="ind-tag">Implant</span>
         </div>
-        <table class="price-table">
-          <caption>Pricing by Size (98mm diameter)</caption>
-          <thead><tr><th>Size (mm)</th><th>Thickness</th><th>Price (€)</th></tr></thead>
-          <tbody>
-            <tr><td>98×12</td><td>12 mm</td><td class="price-col">€121.00</td></tr>
-            <tr><td>98×14</td><td>14 mm</td><td class="price-col">€130.00</td></tr>
-            <tr><td>98×16</td><td>16 mm</td><td class="price-col">€139.00</td></tr>
-            <tr><td>98×18</td><td>18 mm</td><td class="price-col">€147.00</td></tr>
-            <tr><td>98×20</td><td>20 mm</td><td class="price-col">€156.00</td></tr>
-            <tr><td>98×22</td><td>22 mm</td><td class="price-col">€165.00</td></tr>
-            <tr><td>98×25</td><td>25 mm</td><td class="price-col">€170.00</td></tr>
-          </tbody>
-        </table>
+
         <div class="cta-row">
           <a href="contact.html" class="btn-quote">Order Now</a>
           <span class="min-note">Min. 5 discs · EU delivery · Payment on request</span>
@@ -542,19 +460,7 @@
         <div class="indications">
           <span class="ind-tag">Crown</span><span class="ind-tag">Onlay</span><span class="ind-tag">Inlay</span><span class="ind-tag">2–5 Unit Bridge</span><span class="ind-tag">Anterior</span>
         </div>
-        <table class="price-table">
-          <caption>Pricing by Size (98mm diameter)</caption>
-          <thead><tr><th>Size (mm)</th><th>Thickness</th><th>Price (€)</th></tr></thead>
-          <tbody>
-            <tr><td>98×12</td><td>12 mm</td><td class="price-col">€41.00</td></tr>
-            <tr><td>98×14</td><td>14 mm</td><td class="price-col">€45.50</td></tr>
-            <tr><td>98×16</td><td>16 mm</td><td class="price-col">€52.50</td></tr>
-            <tr><td>98×18</td><td>18 mm</td><td class="price-col">€59.00</td></tr>
-            <tr><td>98×20</td><td>20 mm</td><td class="price-col">€65.50</td></tr>
-            <tr><td>98×22</td><td>22 mm</td><td class="price-col">€71.50</td></tr>
-            <tr><td>98×25</td><td>25 mm</td><td class="price-col">€77.00</td></tr>
-          </tbody>
-        </table>
+
         <div class="cta-row">
           <a href="contact.html" class="btn-quote">Order Now</a>
           <span class="min-note">Min. 5 discs · EU delivery · Payment on request</span>
@@ -563,210 +469,63 @@
     </div>
   </div>
 
-  <!-- 8. AIZIR (Aidit) -->
-  <div class="product-block" id="aizir" data-tags="aidit">
-    <div class="product-layout">
-      <div class="product-visual">
-        <img src="aizir.jpg" alt="Aizir"/>
-        <div class="product-badge">Aidit · New Line</div>
-      </div>
-      <div class="product-info">
-        <h2>Aizir</h2>
-        <div class="tagline">Aidite Brand · Multilayer Gradient · Full Spectrum</div>
-        <p class="desc">Aizir is a multilayer gradient disc (5Y incisal + 4Y cervical) supplied by Aidite, covering the full spectrum of indications from veneers to full-arch restorations.</p>
-        <div class="specs-grid">
-          <div class="spec-cell"><label>Bending Strength</label><strong>700–1250 MPa</strong></div>
-          <div class="spec-cell"><label>Transmittance</label><strong>43%–53%</strong></div>
-          <div class="spec-cell"><label>Structure</label><strong>5Y Incisal / 4Y Cervical</strong></div>
-          <div class="spec-cell"><label>Shades</label><strong>19 (VITA + OM)</strong></div>
-          <div class="spec-cell"><label>Sintering Temp</label><strong>1530–1550°C</strong></div>
-        </div>
-        <div class="indications">
-          <span class="ind-tag">Veneer</span><span class="ind-tag">Crown</span><span class="ind-tag">Bridge</span><span class="ind-tag">Full-Arch</span>
-        </div>
-        <table class="price-table">
-          <caption>Pricing by Size (98mm diameter)</caption>
-          <thead><tr><th>Size (mm)</th><th>Thickness</th><th>Price (€)</th></tr></thead>
-          <tbody>
-            <tr><td>98×12</td><td>12 mm</td><td class="price-col">€100.00</td></tr>
-            <tr><td>98×14</td><td>14 mm</td><td class="price-col">€109.00</td></tr>
-            <tr><td>98×16</td><td>16 mm</td><td class="price-col">€124.00</td></tr>
-            <tr><td>98×18</td><td>18 mm</td><td class="price-col">€140.00</td></tr>
-            <tr><td>98×20</td><td>20 mm</td><td class="price-col">€155.00</td></tr>
-            <tr><td>98×22</td><td>22 mm</td><td class="price-col">€171.00</td></tr>
-            <tr><td>98×25</td><td>25 mm</td><td class="price-col">€194.00</td></tr>
-          </tbody>
-        </table>
-        <div class="cta-row">
-          <a href="contact.html" class="btn-quote">Order Now</a>
-          <span class="min-note">Min. 5 discs · EU delivery · Payment on request</span>
-        </div>
-      </div>
+
+
+
+</section>
+
+<section class="additional-materials" id="additional-materials">
+  <div class="additional-materials-inner">
+    <span style="font-size:0.75rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:0.8rem;">Beyond Zirconia</span>
+    <h2>Additional Yucera Materials</h2>
+    <p class="materials-intro">Complementary CAD/CAM materials and finishing consumables for dental laboratories. Ask us to confirm current sizes, shades, and compatibility with your milling system.</p>
+    <div class="materials-grid">
+      <article class="material-card">
+        <div class="material-type">Temporary restorations</div>
+        <h3>Dental PMMA Discs</h3>
+        <p>Monolayer, multilayer, flexible, and removable-denture PMMA options. Yucera lists 98OP and 95ZZ systems with a range of shades.</p>
+      </article>
+      <article class="material-card">
+        <div class="material-type">Model and pattern making</div>
+        <h3>Precision Wax Discs</h3>
+        <p>CAD/CAM wax for detailed dental models and restoration patterns, with clean burnout and low shrinkage. Published thicknesses run from 10 to 30 mm.</p>
+      </article>
+      <article class="material-card">
+        <div class="material-type">Glass ceramic</div>
+        <h3>Lithium Disilicate</h3>
+        <p>HT and LT options for veneers, inlays and onlays, anterior and posterior crowns, and unit bridges. Multiple shades and block sizes are listed.</p>
+      </article>
+      <article class="material-card">
+        <div class="material-type">Press ceramics</div>
+        <h3>Press Porcelain</h3>
+        <p>Yucera press ceramic for aesthetic restorations, with HT/LT translucency and a selection of dental shades.</p>
+      </article>
+      <article class="material-card">
+        <div class="material-type">Finishing</div>
+        <h3>COLORGLOW Stain &amp; Glaze</h3>
+        <p>Surface characterization and glazing for zirconia, copings, PFM, and glass ceramic restorations. The range includes 18 effect colors.</p>
+      </article>
+      <article class="material-card">
+        <div class="material-type">Coloring</div>
+        <h3>Dyeing Solutions</h3>
+        <p>Color liquids for customized shades and natural-looking color transitions on restorations.</p>
+      </article>
+      <article class="material-card">
+        <div class="material-type">CAD/CAM tools</div>
+        <h3>Dental Milling Burs</h3>
+        <p>A selection of bur shapes and sizes for dental milling workflows. Compatibility depends on the milling system.</p>
+      </article>
+      <article class="material-card">
+        <div class="material-type">Finishing accessories</div>
+        <h3>Dental Polish Kit</h3>
+        <p>Yucera polishing accessories for dental laboratory finishing workflows.</p>
+      </article>
+    </div>
+    <div class="materials-contact">
+      <p>Need a specific material, size, shade, or system match?</p>
+      <a href="contact.html" class="btn-quote">Ask us about availability</a>
     </div>
   </div>
-
-  <!-- 9. 3D PRO ZIR ULTRA (Aidit) -->
-  <div class="product-block" id="3d-pro-zir-ultra" data-tags="aidit premium">
-    <div class="product-layout">
-      <div class="product-visual">
-        <img src="3d-pro-zir-ultra.jpg" alt="3D Pro Zir Ultra"/>
-        <div class="product-badge">Aidit · Premium</div>
-      </div>
-      <div class="product-info">
-        <h2>3D Pro Zir Ultra</h2>
-        <div class="tagline">Aidite Brand · 4Y/5Y Gradient · High Performance</div>
-        <p class="desc">3D Pro Zir Ultra features a 4Y (cervical) + 5Y (incisal) gradient structure, delivering premium strength and translucency for crowns, extended bridges, and full-arch cases.</p>
-        <div class="specs-grid">
-          <div class="spec-cell"><label>Bending Strength</label><strong>1250 MPa</strong></div>
-          <div class="spec-cell"><label>Transmittance</label><strong>43%–57%</strong></div>
-          <div class="spec-cell"><label>Structure</label><strong>4Y Cervical / 5Y Incisal</strong></div>
-          <div class="spec-cell"><label>Shades</label><strong>19 (VITA + OM1–3)</strong></div>
-          <div class="spec-cell"><label>Sintering Temp</label><strong>Up to 1550°C</strong></div>
-        </div>
-        <div class="indications">
-          <span class="ind-tag">Crown</span><span class="ind-tag">Bridge up to 14-unit</span><span class="ind-tag">Full-Arch</span>
-        </div>
-        <table class="price-table">
-          <caption>Pricing by Size (98mm diameter)</caption>
-          <thead><tr><th>Size (mm)</th><th>Thickness</th><th>Price (€)</th></tr></thead>
-          <tbody>
-            <tr><td>98×12</td><td>12 mm</td><td class="price-col">€160.00</td></tr>
-            <tr><td>98×14</td><td>14 mm</td><td class="price-col">€160.00</td></tr>
-            <tr><td>98×16</td><td>16 mm</td><td class="price-col">€180.00</td></tr>
-            <tr><td>98×18</td><td>18 mm</td><td class="price-col">€200.00</td></tr>
-            <tr><td>98×20</td><td>20 mm</td><td class="price-col">€220.00</td></tr>
-            <tr><td>98×22</td><td>22 mm</td><td class="price-col">€240.00</td></tr>
-            <tr><td>98×25</td><td>25 mm</td><td class="price-col">€260.00</td></tr>
-          </tbody>
-        </table>
-        <div class="cta-row">
-          <a href="contact.html" class="btn-quote">Order Now</a>
-          <span class="min-note">Min. 5 discs · EU delivery · Payment on request</span>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- 10. 3D PRO ZIR MAX (Aidit) -->
-  <div class="product-block" id="3d-pro-zir-max" data-tags="aidit premium implant">
-    <div class="product-layout">
-      <div class="product-visual">
-        <img src="3d-pro-zir-max.jpg" alt="3D Pro Zir MAX"/>
-        <div class="product-badge">Aidit · Flagship · Large Sizes</div>
-      </div>
-      <div class="product-info">
-        <h2>3D Pro Zir MAX</h2>
-        <div class="tagline">Aidite Brand · 4Y-TZP Gradient · Flagship Full-Arch Line</div>
-        <p class="desc">3D Pro Zir MAX is Aidite's flagship multilayer 4Y-TZP gradient disc, available in extra-thick 98×28 and 98×30 sizes for long-span bridges, full-arch and All-on-X cases.</p>
-        <div class="specs-grid">
-          <div class="spec-cell"><label>Bending Strength</label><strong>≥1300 MPa</strong></div>
-          <div class="spec-cell"><label>Transmittance</label><strong>Up to 48%</strong></div>
-          <div class="spec-cell"><label>Structure</label><strong>Multilayer 4Y-TZP</strong></div>
-          <div class="spec-cell"><label>Shades</label><strong>16 VITA + OM1–3</strong></div>
-          <div class="spec-cell"><label>Sintering Temp</label><strong>Up to 1530°C</strong></div>
-        </div>
-        <div class="indications">
-          <span class="ind-tag">Long-Span Bridge</span><span class="ind-tag">Full-Arch</span><span class="ind-tag">All-on-X</span>
-        </div>
-        <table class="price-table">
-          <caption>Pricing by Size (98mm diameter)</caption>
-          <thead><tr><th>Size (mm)</th><th>Thickness</th><th>Price (€)</th></tr></thead>
-          <tbody>
-            <tr><td>98×20</td><td>20 mm</td><td class="price-col">€220.00</td></tr>
-            <tr><td>98×22</td><td>22 mm</td><td class="price-col">€240.00</td></tr>
-            <tr><td>98×25</td><td>25 mm</td><td class="price-col">€260.00</td></tr>
-            <tr><td>98×28</td><td>28 mm</td><td class="price-col">€270.00</td></tr>
-            <tr><td>98×30</td><td>30 mm</td><td class="price-col">€280.00</td></tr>
-          </tbody>
-        </table>
-        <div class="cta-row">
-          <a href="contact.html" class="btn-quote">Order Now</a>
-          <span class="min-note">Min. 5 discs · EU delivery · Payment on request</span>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- 11. AIZIR FLASH SHT-FPM (Aidite) -->
-  <div class="product-block" id="aizir-flash-sht-fpm" data-tags="aidit">
-    <div class="product-layout">
-      <div class="product-visual">
-        <img src="aizir-flash-sht-fpm.jpg" alt="AiZir Flash SHT-FPM"/>
-        <div class="product-badge">Aidite · Speed Sintering</div>
-      </div>
-      <div class="product-info">
-        <h2>AiZir Flash SHT-FPM</h2>
-        <div class="tagline">Aidite Brand · Super High Translucency · Speed Sintering</div>
-        <p class="desc">AiZir Flash SHT-FPM combines Aidite's fast-sintering Flash technology with stable high translucency, aimed at labs that need premium aesthetics with a faster turnaround.</p>
-        <div class="specs-grid">
-          <div class="spec-cell"><label>Bending Strength</label><strong>~1250–1270 MPa</strong></div>
-          <div class="spec-cell"><label>Transmittance</label><strong>48% (fast/slow stable)</strong></div>
-          <div class="spec-cell"><label>Shades</label><strong>19 (VITA + OM)</strong></div>
-          <div class="spec-cell"><label>Sintering (Rapid)</label><strong>1550°C · ~30 min</strong></div>
-          <div class="spec-cell"><label>Sintering (Conventional)</label><strong>1530°C · ~690 min</strong></div>
-        </div>
-        <div class="indications">
-          <span class="ind-tag">Inlay</span><span class="ind-tag">Posterior Crown</span><span class="ind-tag">Posterior Bridge</span><span class="ind-tag">Screw-Retained</span>
-        </div>
-        <table class="price-table">
-          <caption>Pricing by Size (98mm diameter)</caption>
-          <thead><tr><th>Size (mm)</th><th>Thickness</th><th>Price (€)</th></tr></thead>
-          <tbody>
-            <tr><td>98×12</td><td>12 mm</td><td class="price-col">€115.00</td></tr>
-            <tr><td>98×14</td><td>14 mm</td><td class="price-col">€130.00</td></tr>
-            <tr><td>98×16</td><td>16 mm</td><td class="price-col">€144.00</td></tr>
-            <tr><td>98×18</td><td>18 mm</td><td class="price-col">€162.00</td></tr>
-            <tr><td>98×20</td><td>20 mm</td><td class="price-col">€180.00</td></tr>
-            <tr><td>98×22</td><td>22 mm</td><td class="price-col">€198.00</td></tr>
-            <tr><td>98×25</td><td>25 mm</td><td class="price-col">€224.00</td></tr>
-          </tbody>
-        </table>
-        <div class="cta-row">
-          <a href="contact.html" class="btn-quote">Order Now</a>
-          <span class="min-note">Min. 5 discs · EU delivery · Payment on request</span>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- 12. AIZIR FLASH LONG SPAN BRIDGE (Aidite) -->
-  <div class="product-block" id="aizir-flash-long-span-bridge" data-tags="aidit implant">
-    <div class="product-layout">
-      <div class="product-visual">
-        <img src="aizir-flash-long-span-bridge.jpg" alt="AiZir Flash Long Span Bridge"/>
-        <div class="product-badge">Aidite · Long Span Bridges</div>
-      </div>
-      <div class="product-info">
-        <h2>AiZir Flash Long Span Bridge</h2>
-        <div class="tagline">Aidite Brand · Built for Long-Span & Full-Arch Bridges</div>
-        <p class="desc">AiZir Flash Long Span Bridge is engineered specifically for extensive bridge, full-arch and screw-retained restorations, available in large 98×30mm thickness.</p>
-        <div class="specs-grid">
-          <div class="spec-cell"><label>Bending Strength</label><strong>1250 MPa</strong></div>
-          <div class="spec-cell"><label>Transmittance</label><strong>48%</strong></div>
-          <div class="spec-cell"><label>Shades</label><strong>VITA + Incisal Liquid</strong></div>
-          <div class="spec-cell"><label>Sintering Temp</label><strong>~1490–1550°C</strong></div>
-          <div class="spec-cell"><label>Fast Cycle (Full-Arch)</label><strong>~4.8–5.7 hrs</strong></div>
-        </div>
-        <div class="indications">
-          <span class="ind-tag">Long-Span Bridge</span><span class="ind-tag">Full-Arch</span><span class="ind-tag">Screw-Retained Bridge</span>
-        </div>
-        <table class="price-table">
-          <caption>Pricing by Size (98mm diameter)</caption>
-          <thead><tr><th>Size (mm)</th><th>Thickness</th><th>Price (€)</th></tr></thead>
-          <tbody>
-            <tr><td>98×20</td><td>20 mm</td><td class="price-col">€210.00</td></tr>
-            <tr><td>98×25</td><td>25 mm</td><td class="price-col">€260.00</td></tr>
-            <tr><td>98×30</td><td>30 mm</td><td class="price-col">€270.00</td></tr>
-          </tbody>
-        </table>
-        <div class="cta-row">
-          <a href="contact.html" class="btn-quote">Order Now</a>
-          <span class="min-note">Min. 5 discs · EU delivery · Payment on request</span>
-        </div>
-      </div>
-    </div>
-  </div>
-
 </section>
 
 
@@ -782,23 +541,17 @@
         <th>Transmittance</th>
         <th>Hardness</th>
         <th>Sinter Temp</th>
-        <th>From (98×12)</th>
         <th>Best For</th>
       </tr>
     </thead>
     <tbody>
-      <tr><td class="product-col">ST Multilayer</td><td>1100 MPa</td><td>43%</td><td>—</td><td>1530°C</td><td class="price-start">€64</td><td>Crown, Bridge</td></tr>
-      <tr><td class="product-col">SHT Multilayer</td><td>900 MPa</td><td>46%</td><td>—</td><td>1530°C</td><td class="price-start">€79</td><td>Anterior, Bridge</td></tr>
-      <tr><td class="product-col">4D PRO</td><td>700–1200 MPa</td><td>43–57%</td><td>1200 HV</td><td>1500°C</td><td class="price-start">€101</td><td>Full Arch, Implant</td></tr>
-      <tr><td class="product-col">3D Plus Multilayer</td><td>1200 MPa</td><td>—</td><td>1200 HV</td><td>1530°C</td><td class="price-start">€85.50</td><td>Implant, Anterior</td></tr>
-      <tr><td class="product-col">3D Nature</td><td>700–1050 MPa</td><td>46–57%</td><td>—</td><td>1500°C</td><td class="price-start">€85</td><td>Veneer, Aesthetic</td></tr>
-      <tr><td class="product-col">Pro Master <span class="badge-best">PREMIUM</span></td><td>800–1200 MPa</td><td>43–57%</td><td>—</td><td>1500°C</td><td class="price-start">€121</td><td>Full Range · TOSOH</td></tr>
-      <tr><td class="product-col">ST / HT White</td><td>1200 MPa</td><td>—</td><td>1200 HV</td><td>1530°C</td><td class="price-start">€41</td><td>Monolithic, Volume</td></tr>
-      <tr><td class="product-col">Aizir <span class="badge-best" style="background:var(--blue-zr);">AIDIT</span></td><td>700–1250 MPa</td><td>43–53%</td><td>—</td><td>1530–1550°C</td><td class="price-start">€100</td><td>Veneer, Crown, Bridge, Full-Arch</td></tr>
-      <tr><td class="product-col">3D Pro Zir Ultra <span class="badge-best" style="background:var(--blue-zr);">AIDIT</span></td><td>1250 MPa</td><td>43–57%</td><td>—</td><td>Up to 1550°C</td><td class="price-start">€160</td><td>Crown, 14-Unit Bridge, Full-Arch</td></tr>
-      <tr><td class="product-col">3D Pro Zir MAX <span class="badge-best" style="background:var(--blue-zr);">AIDIT</span></td><td>≥1300 MPa</td><td>Up to 48%</td><td>—</td><td>Up to 1530°C</td><td class="price-start">€220</td><td>Long-Span, Full-Arch, All-on-X</td></tr>
-      <tr><td class="product-col">AiZir Flash SHT-FPM <span class="badge-best" style="background:var(--blue-zr);">AIDIT</span></td><td>~1250–1270 MPa</td><td>48%</td><td>—</td><td>1530–1550°C</td><td class="price-start">€115</td><td>Inlay, Posterior, Screw-Retained</td></tr>
-      <tr><td class="product-col">AiZir Flash Long Span Bridge <span class="badge-best" style="background:var(--blue-zr);">AIDIT</span></td><td>1250 MPa</td><td>48%</td><td>—</td><td>~1490–1550°C</td><td class="price-start">€210</td><td>Long Span / Full-Arch Bridge</td></tr>
+      <tr><td class="product-col">ST Multilayer</td><td>1100 MPa</td><td>43%</td><td>—</td><td>1530°C</td><td>Crown, Bridge</td></tr>
+      <tr><td class="product-col">SHT Multilayer</td><td>900 MPa</td><td>46%</td><td>—</td><td>1530°C</td><td>Anterior, Bridge</td></tr>
+      <tr><td class="product-col">4D PRO</td><td>700–1200 MPa</td><td>43–57%</td><td>1200 HV</td><td>1500°C</td><td>Full Arch, Implant</td></tr>
+      <tr><td class="product-col">3D Plus Multilayer</td><td>1200 MPa</td><td>—</td><td>1200 HV</td><td>1530°C</td><td>Implant, Anterior</td></tr>
+      <tr><td class="product-col">3D Nature</td><td>700–1050 MPa</td><td>46–57%</td><td>—</td><td>1500°C</td><td>Veneer, Aesthetic</td></tr>
+      <tr><td class="product-col">Pro Master <span class="badge-best">PREMIUM</span></td><td>800–1200 MPa</td><td>43–57%</td><td>—</td><td>1500°C</td><td>Full Range · TOSOH</td></tr>
+      <tr><td class="product-col">ST / HT White</td><td>1200 MPa</td><td>—</td><td>1200 HV</td><td>1530°C</td><td>Monolithic, Volume</td></tr>
     </tbody>
   </table>
 </section>
@@ -837,7 +590,7 @@
     <button onclick="closeOrder()" style="position:absolute;top:1rem;right:1rem;background:none;border:none;font-size:1.5rem;cursor:pointer;color:#666;">×</button>
     <div style="font-size:0.75rem;letter-spacing:0.15em;text-transform:uppercase;color:#b89a5e;margin-bottom:0.5rem;">Quick Order</div>
     <h2 style="font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;margin-bottom:0.5rem;">Place Your Order</h2>
-    <p style="font-size:0.85rem;color:#666;margin-bottom:1.5rem;">Min. 5 discs · DDP delivery, cost calculated separately at checkout · First order: 10% OFF with code WELCOME10</p>
+    <p style="font-size:0.85rem;color:#666;margin-bottom:1.5rem;">Min. 5 discs · DDP delivery, cost calculated separately at checkout</p>
     <form id="popup-form" onsubmit="submitPopup(event)">
       <div style="margin-bottom:1rem;"><label style="display:block;font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;color:#666;margin-bottom:0.4rem;">Your Name *</label><input name="name" type="text" required placeholder="Jan Kowalski" style="width:100%;padding:0.75rem;border:1px solid #ddd;font-family:'DM Sans',sans-serif;font-size:0.9rem;outline:none;"></div>
       <div style="margin-bottom:1rem;"><label style="display:block;font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;color:#666;margin-bottom:0.4rem;">Laboratory Name & Country *</label><input name="lab" type="text" required placeholder="Lab Dental GmbH, Germany" style="width:100%;padding:0.75rem;border:1px solid #ddd;font-family:'DM Sans',sans-serif;font-size:0.9rem;outline:none;"></div>
@@ -854,7 +607,7 @@
   function openOrder(){const m=document.getElementById('order-modal');m.style.display='flex';document.body.style.overflow='hidden';}
   function closeOrder(){document.getElementById('order-modal').style.display='none';document.body.style.overflow='';}
   document.getElementById('order-modal').addEventListener('click',function(e){if(e.target===this)closeOrder();});
-  async function submitPopup(e){e.preventDefault();const btn=document.getElementById('popup-submit');btn.textContent='Sending…';btn.disabled=true;const form=document.getElementById('popup-form');try{const res=await fetch('https://formspree.io/f/mgoqjzng',{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}});if(res.ok){document.getElementById('popup-success').style.display='block';btn.textContent='✓ Sent!';form.reset();}else{throw new Error();}}catch{btn.textContent='Send Order Request';btn.disabled=false;alert('Error. Please contact us via WhatsApp: +7 777 356 22 39');}}
+  async function submitPopup(e){e.preventDefault();const btn=document.getElementById('popup-submit');btn.textContent='Sending…';btn.disabled=true;const form=document.getElementById('popup-form');try{const res=await fetch('https://formspree.io/f/mgoqjzng',{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}});if(res.ok){document.getElementById('popup-success').style.display='block';btn.textContent='✓ Sent!';form.reset();}else{throw new Error();}}catch{btn.textContent='Send Order Request';btn.disabled=false;alert('Error. Please contact us via WhatsApp: +33 7 52 95 28 60');}}
 </script>
 </body>
 </html>
